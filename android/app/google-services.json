@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "741459999865",
+    "project_id": "lab04-contactsapp",
+    "storage_bucket": "lab04-contactsapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741459999865:android:0b57ab22e98af5f17d28a8",
+        "android_client_info": {
+          "package_name": "com.example.haphuctho_2224802010631_lab04_contacts_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "741459999865-u1qgdn7ljel952cc9265jvq5o4f22lkg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDR72k3-RLjbmLRM-XH5IfNiSUtzH79Z54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "741459999865-u1qgdn7ljel952cc9265jvq5o4f22lkg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "741459999865-00ae9a99ptms1nk25tadivsftdnu5e1c.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.haphuctho2224802010631Lab04ContactsApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
